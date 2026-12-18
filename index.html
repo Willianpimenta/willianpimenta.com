@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Willian Pimenta — Desenvolvedor Full Stack</title>
+  <meta name="description" content="Willian Pimenta — Desenvolvedor Full Stack em Fortaleza-CE. React, Node.js, TypeScript, Python e IA aplicados a produtos reais, incluindo o mercado imobiliário." />
+  <meta property="og:title" content="Willian Pimenta — Desenvolvedor Full Stack" />
+  <meta property="og:description" content="React, Node.js, TypeScript, Python e IA aplicados a produtos reais." />
+  <meta property="og:url" content="https://willianpimenta.com" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b0f14'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%2338e0a5' font-family='monospace'>WP</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <a href="#topo" class="logo">&lt;wp /&gt;</a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#stack">Stack</a>
+      <a href="#imobiliario">Tech + Imóveis</a>
+      <a href="#contato" class="nav-cta">Contato</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <!-- HERO -->
+    <section class="hero">
+      <p class="mono kicker">// Fortaleza-CE · disponível para projetos</p>
+      <h1>Willian Pimenta</h1>
+      <h2>Desenvolvedor <span class="accent">Full Stack</span></h2>
+      <p class="lead">
+        Construo sistemas web com <strong>React, Node.js, TypeScript e Python</strong>,
+        com foco em performance, arquitetura limpa e uso prático de <strong>IA</strong>.
+        Também atuo no mercado imobiliário — e uso isso para criar tecnologia que resolve
+        problemas reais de negócio.
+      </p>
+      <div class="hero-actions">
+        <a href="#projetos" class="btn primary">Ver projetos</a>
+        <a href="https://github.com/Willianpimenta" target="_blank" rel="noopener" class="btn">GitHub</a>
+        <a href="https://www.linkedin.com/in/willian-rodrigues-dev/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+      </div>
+      <div class="terminal">
+        <div class="term-bar"><span></span><span></span><span></span></div>
+        <pre class="mono"><span class="c">$</span> whoami
+willian-pimenta — full stack developer
+<span class="c">$</span> cat stack.txt
+react · next.js · node · typescript · python · ia/llm
+<span class="c">$</span> cat experiencia.txt
+produtos reais · experiência internacional (Europa) · proptech</pre>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+      <h3 class="section-title"><span class="mono accent">01.</span> Sobre mim</h3>
+      <div class="about">
+        <div>
+          <p>
+            Sou desenvolvedor de software com forte base no ecossistema JavaScript
+            (React, Node.js, TypeScript) e experiência internacional na Europa,
+            trabalhando em produtos reais com foco em performance, escalabilidade e código limpo.
+          </p>
+          <p>
+            Nos últimos tempos tenho me aprofundado em <strong>Inteligência Artificial</strong>:
+            RAG, fine-tuning de modelos, agentes de IA e engenharia de prompt — e aplico isso
+            direto em sistemas que uso no dia a dia.
+          </p>
+          <p>
+            Paralelamente, trabalho no <strong>mercado imobiliário</strong>. Essa vivência me deu
+            visão de negócio, contato direto com clientes e uma fonte constante de problemas
+            reais para resolver com código.
+          </p>
+        </div>
+        <ul class="facts">
+          <li><span class="mono accent">→</span> Full Stack (front + back + deploy)</li>
+          <li><span class="mono accent">→</span> Experiência internacional</li>
+          <li><span class="mono accent">→</span> IA aplicada: RAG, agentes, fine-tuning</li>
+          <li><span class="mono accent">→</span> Visão de negócio (mercado imobiliário)</li>
+          <li><span class="mono accent">→</span> Fortaleza-CE · remoto ou presencial</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="section">
+      <h3 class="section-title"><span class="mono accent">02.</span> Projetos</h3>
+      <div class="filters">
+        <button class="chip active" data-filter="all">Todos</button>
+        <button class="chip" data-filter="web">Web / Sistemas</button>
+        <button class="chip" data-filter="ia">IA & Dados</button>
+        <button class="chip" data-filter="imob">Imobiliário</button>
+      </div>
+
+      <div class="grid">
+        <article class="card featured" data-tags="web ia imob">
+          <div class="card-top"><span class="tag">Destaque</span><span class="mono lang">TypeScript</span></div>
+          <h4>BRE Hub</h4>
+          <p>Sistema interno para imobiliária: gestão de imóveis, documentos e geração de contratos com IA. Usado no dia a dia da operação.</p>
+          <div class="links">
+            <a href="https://bre-hub-amber.vercel.app" target="_blank" rel="noopener">Ver online ↗</a>
+            <span class="private">código privado</span>
+          </div>
+        </article>
+
+        <article class="card" data-tags="web">
+          <div class="card-top"><span class="mono lang">TypeScript</span></div>
+          <h4>Tiks — Sistema de Transporte</h4>
+          <p>Sistema para gestão de transporte de alunos e vendas: cadastro, controle e operação.</p>
+          <div class="links">
+            <a href="https://tiks-sistema.vercel.app" target="_blank" rel="noopener">Ver online ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="ia imob">
+          <div class="card-top"><span class="mono lang">Jupyter / Python</span></div>
+          <h4>Análise de Dados Imobiliários</h4>
+          <p>Análise exploratória de dados do mercado imobiliário: preços, padrões e insights para tomada de decisão.</p>
+          <div class="links">
+            <a href="https://github.com/Willianpimenta/Real-estate-data-analysis" target="_blank" rel="noopener">Código ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="ia imob">
+          <div class="card-top"><span class="mono lang">Python</span></div>
+          <h4>BuscarM2</h4>
+          <p>Ferramenta que coleta e calcula a média de preço do m² por região, apoiando avaliação e precificação de imóveis.</p>
+          <div class="links"><span class="private">código privado</span></div>
+        </article>
+
+        <article class="card" data-tags="ia">
+          <div class="card-top"><span class="mono lang">Python</span></div>
+          <h4>Agentes de IA para Games</h4>
+          <p>Desafio de construção de agentes de IA com Python.</p>
+          <div class="links">
+            <a href="https://github.com/Willianpimenta/desafio_agentes_ia_games" target="_blank" rel="noopener">Código ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="ia">
+          <div class="card-top"><span class="mono lang">Jupyter / Python</span></div>
+          <h4>RAG — Retrieval Augmented Generation</h4>
+          <p>Implementação de RAG para respostas de LLM baseadas em documentos próprios.</p>
+          <div class="links">
+            <a href="https://github.com/Willianpimenta/DesafioRAG-Rocketseat" target="_blank" rel="noopener">Código ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="ia">
+          <div class="card-top"><span class="mono lang">Python</span></div>
+          <h4>Fine-tuning de Modelos</h4>
+          <p>Ajuste fino de modelos de linguagem para tarefas específicas.</p>
+          <div class="links">
+            <a href="https://github.com/Willianpimenta/Desafio-fine-tuning" target="_blank" rel="noopener">Código ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="web">
+          <div class="card-top"><span class="mono lang">PHP</span></div>
+          <h4>João Buggy Tour</h4>
+          <p>Site institucional para cliente do setor de turismo.</p>
+          <div class="links"><span class="private">projeto de cliente</span></div>
+        </article>
+
+        <article class="card" data-tags="web">
+          <div class="card-top"><span class="mono lang">HTML / CSS / JS</span></div>
+          <h4>Reserva de Hotel</h4>
+          <p>Interface de reservas para hotel, responsiva e publicada na web.</p>
+          <div class="links">
+            <a href="https://reserva-hotel-puce.vercel.app" target="_blank" rel="noopener">Ver online ↗</a>
+            <a href="https://github.com/Willianpimenta/Reserva-hotel" target="_blank" rel="noopener">Código ↗</a>
+          </div>
+        </article>
+
+        <article class="card" data-tags="web">
+          <div class="card-top"><span class="mono lang">TypeScript</span></div>
+          <h4>Cripto & Blockchain</h4>
+          <p>Estudos e implementação de conceitos de blockchain com TypeScript.</p>
+          <div class="links">
+            <a href="https://github.com/Willianpimenta/Cripto-blockchain" target="_blank" rel="noopener">Código ↗</a>
+          </div>
+        </article>
+      </div>
+      <p class="more">Mais projetos no <a href="https://github.com/Willianpimenta?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a></p>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section">
+      <h3 class="section-title"><span class="mono accent">03.</span> Stack</h3>
+      <div class="stack">
+        <div class="stack-col">
+          <h5>Front-end</h5>
+          <ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li><li>HTML / CSS</li><li>Bootstrap</li></ul>
+        </div>
+        <div class="stack-col">
+          <h5>Back-end</h5>
+          <ul><li>Node.js</li><li>Python</li><li>PHP</li><li>MySQL</li><li>APIs REST</li></ul>
+        </div>
+        <div class="stack-col">
+          <h5>IA & Dados</h5>
+          <ul><li>LLMs / Prompt Engineering</li><li>RAG</li><li>Fine-tuning</li><li>Agentes de IA</li><li>Pandas / Jupyter</li></ul>
+        </div>
+        <div class="stack-col">
+          <h5>Infra & Ferramentas</h5>
+          <ul><li>AWS</li><li>Vercel</li><li>Git / GitHub</li><li>Automação</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMOBILIARIO -->
+    <section id="imobiliario" class="section">
+      <h3 class="section-title"><span class="mono accent">04.</span> Tecnologia + Mercado Imobiliário</h3>
+      <p class="section-lead">
+        Além de programar, atuo no mercado imobiliário. Essa combinação me torna um dev que
+        entende o negócio por dentro — sei o que o corretor, o cliente e o gestor precisam,
+        e transformo isso em software.
+      </p>
+      <div class="imob-grid">
+        <div class="imob-card">
+          <span class="icon">🏠</span>
+          <h5>Sistemas para imobiliárias</h5>
+          <p>Gestão de imóveis, documentos e contratos gerados com IA — feitos a partir da rotina real de uma imobiliária.</p>
+        </div>
+        <div class="imob-card">
+          <span class="icon">📊</span>
+          <h5>Dados e precificação</h5>
+          <p>Coleta e análise de preços de m² por região para apoiar avaliação, captação e negociação.</p>
+        </div>
+        <div class="imob-card">
+          <span class="icon">🎬</span>
+          <h5>Automação de marketing</h5>
+          <p>Ferramentas e templates para produzir vídeos de imóveis em escala para redes sociais.</p>
+        </div>
+        <div class="imob-card">
+          <span class="icon">🤝</span>
+          <h5>Visão de negócio</h5>
+          <p>Contato direto com clientes e negociação: entrego tecnologia pensando em resultado, não só em código.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section contact">
+      <h3 class="section-title"><span class="mono accent">05.</span> Contato</h3>
+      <p class="section-lead">Tem um projeto, vaga ou ideia? Vamos conversar.</p>
+      <div class="hero-actions center">
+        <a href="mailto:wr.198400@gmail.com" class="btn primary">Enviar e-mail</a>
+        <a href="https://www.linkedin.com/in/willian-rodrigues-dev/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+        <a href="https://github.com/Willianpimenta" target="_blank" rel="noopener" class="btn">GitHub</a>
+        <a href="https://www.instagram.com/willianrodriguespi/" target="_blank" rel="noopener" class="btn">Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <p>© <span id="ano"></span> Willian Pimenta · feito à mão com HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
