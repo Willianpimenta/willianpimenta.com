@@ -3,262 +3,413 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Willian Pimenta — Desenvolvedor Full Stack</title>
-  <meta name="description" content="Willian Pimenta — Desenvolvedor Full Stack em Fortaleza-CE. React, Node.js, TypeScript, Python e IA aplicados a produtos reais, incluindo o mercado imobiliário." />
-  <meta property="og:title" content="Willian Pimenta — Desenvolvedor Full Stack" />
-  <meta property="og:description" content="React, Node.js, TypeScript, Python e IA aplicados a produtos reais." />
-  <meta property="og:url" content="https://willianpimenta.com" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b0f14'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%2338e0a5' font-family='monospace'>WP</text></svg>" />
+  <title>Willian Pimenta — Tecnologia, IA e Mercado Imobiliário · Fortaleza-CE</title>
+  <meta name="description" content="Willian Rodrigues Pimenta: empreendedor e desenvolvedor em Fortaleza-CE. Fundador da Astrum (software e IA) e COO da Beach Real Estate. Sites, sistemas, apps e inteligência artificial." />
+  <meta name="theme-color" content="#050b14" />
+  <link rel="canonical" href="https://willianpimenta.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Willian Pimenta — Tecnologia, IA e Mercado Imobiliário" />
+  <meta property="og:description" content="Fundador da Astrum e COO da Beach Real Estate. Sites, sistemas, apps e IA em Fortaleza, Aquiraz e Eusébio." />
+  <meta property="og:url" content="https://willianpimenta.com/" />
+  <meta property="og:image" content="https://willianpimenta.com/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Willian Rodrigues Pimenta",
+    "url": "https://willianpimenta.com",
+    "image": "https://willianpimenta.com/assets/willian.webp",
+    "jobTitle": "Founder & CEO, Astrum · COO, Beach Real Estate",
+    "address": { "@type": "PostalAddress", "addressLocality": "Fortaleza", "addressRegion": "CE", "addressCountry": "BR" },
+    "sameAs": [
+      "https://www.instagram.com/willianrodriguespi/",
+      "https://www.linkedin.com/in/willian-rodrigues-dev/",
+      "https://github.com/Willianpimenta"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <a href="#topo" class="logo">&lt;wp /&gt;</a>
-    <nav>
-      <a href="#sobre">Sobre</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#stack">Stack</a>
-      <a href="#imobiliario">Tech + Imóveis</a>
-      <a href="#contato" class="nav-cta">Contato</a>
-    </nav>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Ícones reutilizáveis -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="wpGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#1fe0cc" /><stop offset="1" stop-color="#3aa8ff" />
+      </linearGradient>
+    </defs>
+    <symbol id="wp-mark" viewBox="0 0 120 110">
+      <path d="M12 20 L30 84 L48 36 L66 84 L84 20 L84 96 M84 20 H97 A20 20 0 0 1 97 60 H84" fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 8c-.1-1.6-.4-3-1.6-4.2S17.6 2.2 16 2.1C14.4 2 9.6 2 8 2.1 6.4 2.2 5 2.5 3.8 3.7S2.2 6.4 2.1 8C2 9.6 2 14.4 2.1 16c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.2 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4 0-8zm-2.1 9.7a3.3 3.3 0 0 1-1.9 1.9c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.9-1.9c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.9-1.9c1.3-.5 4.4-.4 5.9-.4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.9 1.9c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3a3.2 3.2 0 0 1 2.9-1.6c3 0 3.6 2 3.6 4.6V19z"/></symbol>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 2.9.8.1-.7.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.8-.5zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5h18v11H3zM3.5 7l8.5 6.5L20.5 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></symbol>
+  </svg>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#topo" class="brand" aria-label="Willian Pimenta — início">
+        <svg><use href="#wp-mark" stroke="url(#wpGrad)" /></svg>
+        <span class="brand-name">Willian Pimenta</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Principal">
+        <a href="#sobre" data-i18n="nav.about">Sobre</a>
+        <a href="#servicos" data-i18n="nav.services">Serviços</a>
+        <a href="#imoveis" data-i18n="nav.estate">Imóveis</a>
+        <a href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a href="#contato" data-i18n="nav.contact">Contato</a>
+        <a href="dev/" class="nav-dev-m" data-i18n="nav.dev">&lt;/&gt; Carreira Dev</a>
+      </nav>
+      <div class="nav-right">
+        <a href="dev/" class="nav-dev" data-i18n="nav.dev">&lt;/&gt; Carreira Dev</a>
+        <div class="lang" role="group" aria-label="Idioma / Language / Sprache">
+          <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-lang="de" aria-pressed="false">DE</button>
+        </div>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      </div>
+    </div>
   </header>
 
   <main id="topo">
-    <!-- HERO -->
+    <!-- ============ HERO ============ -->
     <section class="hero">
-      <p class="mono kicker">// Fortaleza-CE · disponível para projetos</p>
-      <h1>Willian Pimenta</h1>
-      <h2>Desenvolvedor <span class="accent">Full Stack</span></h2>
-      <p class="lead">
-        Construo sistemas web com <strong>React, Node.js, TypeScript e Python</strong>,
-        com foco em performance, arquitetura limpa e uso prático de <strong>IA</strong>.
-        Também atuo no mercado imobiliário — e uso isso para criar tecnologia que resolve
-        problemas reais de negócio.
-      </p>
-      <div class="hero-actions">
-        <a href="#projetos" class="btn primary">Ver projetos</a>
-        <a href="https://github.com/Willianpimenta" target="_blank" rel="noopener" class="btn">GitHub</a>
-        <a href="https://www.linkedin.com/in/willian-rodrigues-dev/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
-      </div>
-      <div class="terminal">
-        <div class="term-bar"><span></span><span></span><span></span></div>
-        <pre class="mono"><span class="c">$</span> whoami
-willian-pimenta — full stack developer
-<span class="c">$</span> cat stack.txt
-react · next.js · node · typescript · python · ia/llm
-<span class="c">$</span> cat experiencia.txt
-produtos reais · experiência internacional (Europa) · proptech</pre>
-      </div>
-    </section>
-
-    <!-- SOBRE -->
-    <section id="sobre" class="section">
-      <h3 class="section-title"><span class="mono accent">01.</span> Sobre mim</h3>
-      <div class="about">
+      <div class="container hero-grid">
         <div>
-          <p>
-            Sou desenvolvedor de software com forte base no ecossistema JavaScript
-            (React, Node.js, TypeScript) e experiência internacional na Europa,
-            trabalhando em produtos reais com foco em performance, escalabilidade e código limpo.
-          </p>
-          <p>
-            Nos últimos tempos tenho me aprofundado em <strong>Inteligência Artificial</strong>:
-            RAG, fine-tuning de modelos, agentes de IA e engenharia de prompt — e aplico isso
-            direto em sistemas que uso no dia a dia.
-          </p>
-          <p>
-            Paralelamente, trabalho no <strong>mercado imobiliário</strong>. Essa vivência me deu
-            visão de negócio, contato direto com clientes e uma fonte constante de problemas
-            reais para resolver com código.
-          </p>
+          <div class="location reveal"><span class="dot"></span><span data-i18n="hero.location">Fortaleza · Aquiraz · Eusébio — Ceará</span></div>
+          <p class="hello reveal d1" data-i18n="hero.hello">Olá, eu sou</p>
+          <h1 class="reveal d1">Willian <span class="last grad-sea">Pimenta</span></h1>
+          <p class="hero-sub reveal d2" data-i18n="hero.sub">Empreendedor e desenvolvedor. Uno <strong>tecnologia, inteligência artificial e mercado imobiliário</strong> para fazer negócios crescerem, do código ao contrato.</p>
+          <ul class="roles reveal d3">
+            <li><span class="r-sea"></span><b>Astrum</b> <i data-i18n="hero.role1">Fundador & CEO</i></li>
+            <li><span class="r-sun"></span><b>Beach Real Estate</b> <i data-i18n="hero.role2">Co-fundador & COO</i></li>
+            <li><span class="r-sky"></span><b>Dev</b> <i data-i18n="hero.role3">Full Stack & IA</i></li>
+          </ul>
+          <div class="hero-actions reveal d4">
+            <a class="btn btn-primary" data-wa="hello" href="https://wa.me/5585987191436" target="_blank" rel="noopener">
+              <svg><use href="#i-wa" /></svg><span data-i18n="cta.whatsapp">Falar no WhatsApp</span>
+            </a>
+            <a class="btn" href="#servicos"><span data-i18n="cta.services">Ver serviços</span><svg><use href="#i-arrow" /></svg></a>
+          </div>
+          <div class="socials reveal d4">
+            <a href="https://www.instagram.com/willianrodriguespi/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig" /></svg></a>
+            <a href="https://www.linkedin.com/in/willian-rodrigues-dev/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in" /></svg></a>
+            <a href="https://github.com/Willianpimenta" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-gh" /></svg></a>
+            <a href="mailto:wr.198400@gmail.com" aria-label="E-mail"><svg><use href="#i-mail" /></svg></a>
+          </div>
         </div>
-        <ul class="facts">
-          <li><span class="mono accent">→</span> Full Stack (front + back + deploy)</li>
-          <li><span class="mono accent">→</span> Experiência internacional</li>
-          <li><span class="mono accent">→</span> IA aplicada: RAG, agentes, fine-tuning</li>
-          <li><span class="mono accent">→</span> Visão de negócio (mercado imobiliário)</li>
-          <li><span class="mono accent">→</span> Fortaleza-CE · remoto ou presencial</li>
-        </ul>
+
+        <div class="portrait reveal d2">
+          <div class="portrait-frame">
+            <img src="assets/willian.webp" alt="Willian Pimenta em evento de inovação com bandeiras de vários países" width="800" height="880" fetchpriority="high" />
+          </div>
+          <div class="badge-float badge-1">
+            <img src="assets/logos/astrum-tech.png" alt="" />
+            <div><b>Astrum</b><span data-i18n="hero.badge1">Software & IA</span></div>
+          </div>
+          <div class="badge-float badge-2">
+            <img src="assets/logos/beach-real-estate.png" alt="" style="width:54px" />
+            <div><b>Beach Real Estate</b><span data-i18n="hero.badge2">Clientes do mundo todo</span></div>
+          </div>
+        </div>
+      </div>
+      <a href="#numeros" class="scroll-hint" aria-label="Rolar para baixo"></a>
+    </section>
+
+    <!-- ============ NÚMEROS ============ -->
+    <section class="stats" id="numeros">
+      <div class="container stats-grid">
+        <div class="stat reveal"><strong class="grad-sea" data-count="3">3</strong><span data-i18n="stats.1">empresas fundadas</span></div>
+        <div class="stat reveal d1"><strong class="grad-sun" data-count="1">1</strong><span data-i18n="stats.2">empresa vendida (Bear Design)</span></div>
+        <div class="stat reveal d2"><strong class="grad-sea" data-count="5">5</strong><span data-i18n="stats.3">idiomas no atendimento da Beach</span></div>
+        <div class="stat reveal d3"><strong class="grad-sun" data-count="2">2</strong><span data-i18n="stats.4">mercados: tecnologia e imóveis</span></div>
       </div>
     </section>
 
-    <!-- PROJETOS -->
-    <section id="projetos" class="section">
-      <h3 class="section-title"><span class="mono accent">02.</span> Projetos</h3>
-      <div class="filters">
-        <button class="chip active" data-filter="all">Todos</button>
-        <button class="chip" data-filter="web">Web / Sistemas</button>
-        <button class="chip" data-filter="ia">IA & Dados</button>
-        <button class="chip" data-filter="imob">Imobiliário</button>
-      </div>
-
-      <div class="grid">
-        <article class="card featured" data-tags="web ia imob">
-          <div class="card-top"><span class="tag">Destaque</span><span class="mono lang">TypeScript</span></div>
-          <h4>BRE Hub</h4>
-          <p>Sistema interno para imobiliária: gestão de imóveis, documentos e geração de contratos com IA. Usado no dia a dia da operação.</p>
-          <div class="links">
-            <a href="https://bre-hub-amber.vercel.app" target="_blank" rel="noopener">Ver online ↗</a>
-            <span class="private">código privado</span>
+    <!-- ============ PARCEIROS ============ -->
+    <section class="partners" aria-labelledby="partnersTitle">
+      <p class="partners-title" id="partnersTitle" data-i18n="partners.title">Empresas e marcas com quem já construí</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <div class="logo-item"><img src="assets/logos/beach-real-estate.png" alt="Beach Real Estate" loading="lazy" /></div>
+            <div class="logo-item sm"><img src="assets/logos/astrum-tech.png" alt="" loading="lazy" /><span class="logo-name">Astrum</span></div>
+            <div class="logo-item"><img src="assets/logos/bear-design.png" alt="Bear Design" loading="lazy" /></div>
+            <div class="logo-item"><img src="assets/logos/exklusive.png" alt="Exklusive Home & Business" loading="lazy" /></div>
+            <div class="logo-item tall"><img src="assets/logos/herllon-damasceno.png" alt="Hérllon Damasceno Advocacia e Consultoria Jurídica" loading="lazy" /></div>
+            <div class="logo-item"><img src="assets/logos/joao-buggy-tour.png" alt="João Buggy Tour" loading="lazy" /></div>
           </div>
-        </article>
-
-        <article class="card" data-tags="web">
-          <div class="card-top"><span class="mono lang">TypeScript</span></div>
-          <h4>Tiks — Sistema de Transporte</h4>
-          <p>Sistema para gestão de transporte de alunos e vendas: cadastro, controle e operação.</p>
-          <div class="links">
-            <a href="https://tiks-sistema.vercel.app" target="_blank" rel="noopener">Ver online ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-tags="ia imob">
-          <div class="card-top"><span class="mono lang">Jupyter / Python</span></div>
-          <h4>Análise de Dados Imobiliários</h4>
-          <p>Análise exploratória de dados do mercado imobiliário: preços, padrões e insights para tomada de decisão.</p>
-          <div class="links">
-            <a href="https://github.com/Willianpimenta/Real-estate-data-analysis" target="_blank" rel="noopener">Código ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-tags="ia imob">
-          <div class="card-top"><span class="mono lang">Python</span></div>
-          <h4>BuscarM2</h4>
-          <p>Ferramenta que coleta e calcula a média de preço do m² por região, apoiando avaliação e precificação de imóveis.</p>
-          <div class="links"><span class="private">código privado</span></div>
-        </article>
-
-        <article class="card" data-tags="ia">
-          <div class="card-top"><span class="mono lang">Python</span></div>
-          <h4>Agentes de IA para Games</h4>
-          <p>Desafio de construção de agentes de IA com Python.</p>
-          <div class="links">
-            <a href="https://github.com/Willianpimenta/desafio_agentes_ia_games" target="_blank" rel="noopener">Código ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-tags="ia">
-          <div class="card-top"><span class="mono lang">Jupyter / Python</span></div>
-          <h4>RAG — Retrieval Augmented Generation</h4>
-          <p>Implementação de RAG para respostas de LLM baseadas em documentos próprios.</p>
-          <div class="links">
-            <a href="https://github.com/Willianpimenta/DesafioRAG-Rocketseat" target="_blank" rel="noopener">Código ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-tags="ia">
-          <div class="card-top"><span class="mono lang">Python</span></div>
-          <h4>Fine-tuning de Modelos</h4>
-          <p>Ajuste fino de modelos de linguagem para tarefas específicas.</p>
-          <div class="links">
-            <a href="https://github.com/Willianpimenta/Desafio-fine-tuning" target="_blank" rel="noopener">Código ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-tags="web">
-          <div class="card-top"><span class="mono lang">PHP</span></div>
-          <h4>João Buggy Tour</h4>
-          <p>Site institucional para cliente do setor de turismo.</p>
-          <div class="links"><span class="private">projeto de cliente</span></div>
-        </article>
-
-        <article class="card" data-tags="web">
-          <div class="card-top"><span class="mono lang">HTML / CSS / JS</span></div>
-          <h4>Reserva de Hotel</h4>
-          <p>Interface de reservas para hotel, responsiva e publicada na web.</p>
-          <div class="links">
-            <a href="https://reserva-hotel-puce.vercel.app" target="_blank" rel="noopener">Ver online ↗</a>
-            <a href="https://github.com/Willianpimenta/Reserva-hotel" target="_blank" rel="noopener">Código ↗</a>
-          </div>
-        </article>
-
-        <article class="card" data-tags="web">
-          <div class="card-top"><span class="mono lang">TypeScript</span></div>
-          <h4>Cripto & Blockchain</h4>
-          <p>Estudos e implementação de conceitos de blockchain com TypeScript.</p>
-          <div class="links">
-            <a href="https://github.com/Willianpimenta/Cripto-blockchain" target="_blank" rel="noopener">Código ↗</a>
-          </div>
-        </article>
-      </div>
-      <p class="more">Mais projetos no <a href="https://github.com/Willianpimenta?tab=repositories" target="_blank" rel="noopener">GitHub ↗</a></p>
-    </section>
-
-    <!-- STACK -->
-    <section id="stack" class="section">
-      <h3 class="section-title"><span class="mono accent">03.</span> Stack</h3>
-      <div class="stack">
-        <div class="stack-col">
-          <h5>Front-end</h5>
-          <ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>JavaScript</li><li>HTML / CSS</li><li>Bootstrap</li></ul>
-        </div>
-        <div class="stack-col">
-          <h5>Back-end</h5>
-          <ul><li>Node.js</li><li>Python</li><li>PHP</li><li>MySQL</li><li>APIs REST</li></ul>
-        </div>
-        <div class="stack-col">
-          <h5>IA & Dados</h5>
-          <ul><li>LLMs / Prompt Engineering</li><li>RAG</li><li>Fine-tuning</li><li>Agentes de IA</li><li>Pandas / Jupyter</li></ul>
-        </div>
-        <div class="stack-col">
-          <h5>Infra & Ferramentas</h5>
-          <ul><li>AWS</li><li>Vercel</li><li>Git / GitHub</li><li>Automação</li></ul>
         </div>
       </div>
     </section>
 
-    <!-- IMOBILIARIO -->
-    <section id="imobiliario" class="section">
-      <h3 class="section-title"><span class="mono accent">04.</span> Tecnologia + Mercado Imobiliário</h3>
-      <p class="section-lead">
-        Além de programar, atuo no mercado imobiliário. Essa combinação me torna um dev que
-        entende o negócio por dentro — sei o que o corretor, o cliente e o gestor precisam,
-        e transformo isso em software.
-      </p>
-      <div class="imob-grid">
-        <div class="imob-card">
-          <span class="icon">🏠</span>
-          <h5>Sistemas para imobiliárias</h5>
-          <p>Gestão de imóveis, documentos e contratos gerados com IA — feitos a partir da rotina real de uma imobiliária.</p>
-        </div>
-        <div class="imob-card">
-          <span class="icon">📊</span>
-          <h5>Dados e precificação</h5>
-          <p>Coleta e análise de preços de m² por região para apoiar avaliação, captação e negociação.</p>
-        </div>
-        <div class="imob-card">
-          <span class="icon">🎬</span>
-          <h5>Automação de marketing</h5>
-          <p>Ferramentas e templates para produzir vídeos de imóveis em escala para redes sociais.</p>
-        </div>
-        <div class="imob-card">
-          <span class="icon">🤝</span>
-          <h5>Visão de negócio</h5>
-          <p>Contato direto com clientes e negociação: entrego tecnologia pensando em resultado, não só em código.</p>
+    <!-- ============ SOBRE ============ -->
+    <section class="section" id="sobre">
+      <div class="container about-grid">
+        <figure class="about-photo reveal">
+          <div class="frame"><img src="assets/willian-evento.webp" alt="Willian Pimenta de terno em evento internacional de inovação" loading="lazy" width="1000" height="1333" /></div>
+          <figcaption data-i18n="about.caption">// Conexões Globais & Diplomacia da Inovação</figcaption>
+        </figure>
+        <div class="about-text">
+          <span class="eyebrow" data-i18n="about.eyebrow">Sobre mim</span>
+          <h2 class="h2 reveal" data-i18n="about.title">Do Ceará para clientes do mundo inteiro.</h2>
+          <p class="reveal" data-i18n="about.p1">Sou <strong>Willian Rodrigues Pimenta</strong>, empreendedor e desenvolvedor de software em Fortaleza. Já fundei três empresas e vendi uma delas. Hoje conecto o que mais gosto de fazer: <strong>criar tecnologia que resolve problemas reais de negócio</strong>.</p>
+          <p class="reveal" data-i18n="about.p2">Programo com JavaScript, TypeScript, Python e IA, tenho experiência internacional na Europa e vivo o mercado imobiliário por dentro. Por isso entendo tanto o código quanto o cliente, o corretor e o investidor.</p>
+
+          <ol class="timeline">
+            <li class="tl-item reveal">
+              <div class="tl-logo"><img src="assets/logos/astrum-tech.png" alt="" /></div>
+              <div>
+                <span class="tl-tag now" data-i18n="tl.now">Atual</span>
+                <h3>Astrum</h3>
+                <p class="tl-role" data-i18n="tl.astrum.role">Fundador & CEO</p>
+                <p data-i18n="tl.astrum.text">Empresa de tecnologia focada em sistemas sob medida, inteligência artificial, sites e aplicativos. Transformamos ideias e processos em software.</p>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <div class="tl-logo"><img src="assets/logos/beach-icon.png" alt="" /></div>
+              <div>
+                <span class="tl-tag now" data-i18n="tl.now">Atual</span>
+                <h3>Beach Real Estate</h3>
+                <p class="tl-role" data-i18n="tl.beach.role">Co-fundador & COO · com Markus Fischer</p>
+                <p data-i18n="tl.beach.text">Imobiliária e consultoria com foco em clientes internacionais no litoral do Ceará. Cuido do marketing, da equipe de corretores, dos projetos com incorporadoras, de contratos e parcerias.</p>
+              </div>
+            </li>
+            <li class="tl-item reveal">
+              <div class="tl-logo"><img src="assets/logos/bear-icon.png" alt="" /></div>
+              <div>
+                <span class="tl-tag exit" data-i18n="tl.exit">Vendida</span>
+                <h3>Bear Design</h3>
+                <p class="tl-role" data-i18n="tl.bear.role">Fundador</p>
+                <p data-i18n="tl.bear.text">Agência de marketing que fundei e vendi: filmagem, tráfego pago e criativos para empresas. Foi onde aprendi a vender e a gerar resultado para clientes.</p>
+              </div>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <!-- CONTATO -->
-    <section id="contato" class="section contact">
-      <h3 class="section-title"><span class="mono accent">05.</span> Contato</h3>
-      <p class="section-lead">Tem um projeto, vaga ou ideia? Vamos conversar.</p>
-      <div class="hero-actions center">
-        <a href="mailto:wr.198400@gmail.com" class="btn primary">Enviar e-mail</a>
-        <a href="https://www.linkedin.com/in/willian-rodrigues-dev/" target="_blank" rel="noopener" class="btn">LinkedIn</a>
-        <a href="https://github.com/Willianpimenta" target="_blank" rel="noopener" class="btn">GitHub</a>
-        <a href="https://www.instagram.com/willianrodriguespi/" target="_blank" rel="noopener" class="btn">Instagram</a>
+    <!-- ============ SERVIÇOS ============ -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <div class="services-head">
+          <div>
+            <span class="eyebrow" data-i18n="services.eyebrow">Serviços</span>
+            <h2 class="h2 reveal" data-i18n="services.title">Sua ideia vira produto.</h2>
+            <p class="lead reveal" data-i18n="services.lead">Eu e o time da Astrum criamos tecnologia sob medida para empresas de Fortaleza, do Ceará e de fora. Você explica o problema, a gente entrega a solução.</p>
+          </div>
+          <a class="astrum-sign reveal" href="https://www.instagram.com/astrum.tech/" target="_blank" rel="noopener">
+            <img src="assets/logos/astrum-tech.png" alt="" />
+            <div><b>Astrum</b><span data-i18n="services.astrum">Inovação em software · @astrum.tech</span></div>
+          </a>
+        </div>
+
+        <div class="services-grid">
+          <article class="service featured reveal">
+            <span class="pill" data-i18n="services.focus">Foco principal</span>
+            <span class="service-num">01</span>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M19 15l.8 2 2.2.7-2.2.8-.8 2-.8-2-2.2-.8 2.2-.7z"/><path d="M5 16l.6 1.4 1.4.6-1.4.6L5 20l-.6-1.4L3 18l1.4-.6z"/></svg></div>
+            <h3 data-i18n="services.s1.title">Sistemas & Inteligência Artificial</h3>
+            <p data-i18n="services.s1.text">Software sob medida que automatiza o trabalho repetitivo e coloca a IA para trabalhar pela sua empresa.</p>
+            <ul>
+              <li data-i18n="services.s1.l1">Sistemas web e painéis de gestão</li>
+              <li data-i18n="services.s1.l2">Automações e agentes de IA</li>
+              <li data-i18n="services.s1.l3">Chatbots e atendimento inteligente</li>
+              <li data-i18n="services.s1.l4">Integrações entre ferramentas e APIs</li>
+            </ul>
+            <a class="link-arrow" data-wa="s1" href="https://wa.me/5585987191436" target="_blank" rel="noopener"><span data-i18n="services.ask">Pedir orçamento</span> <span>→</span></a>
+          </article>
+
+          <article class="service sky reveal d1">
+            <span class="service-num">02</span>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="14" height="11" rx="2"/><path d="M6 19h6M9 15v4"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M18.5 17.5h1"/></svg></div>
+            <h3 data-i18n="services.s2.title">Sites & Aplicativos</h3>
+            <p data-i18n="services.s2.text">Presença digital rápida, bonita e feita para vender, no computador e no celular.</p>
+            <ul>
+              <li data-i18n="services.s2.l1">Sites institucionais e landing pages</li>
+              <li data-i18n="services.s2.l2">Aplicativos mobile (Android e iOS)</li>
+              <li data-i18n="services.s2.l3">Lojas virtuais e e-commerce</li>
+              <li data-i18n="services.s2.l4">Design de interface (UI/UX)</li>
+            </ul>
+            <a class="link-arrow" data-wa="s2" href="https://wa.me/5585987191436" target="_blank" rel="noopener"><span data-i18n="services.ask">Pedir orçamento</span> <span>→</span></a>
+          </article>
+
+          <article class="service sun reveal d2">
+            <span class="service-num">03</span>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></svg></div>
+            <h3 data-i18n="services.s3.title">Marketing & Marca</h3>
+            <p data-i18n="services.s3.text">A experiência de agência da Bear Design, agora junto com tecnologia: marca forte e anúncios que trazem cliente.</p>
+            <ul>
+              <li data-i18n="services.s3.l1">Identidade visual e branding</li>
+              <li data-i18n="services.s3.l2">Filmagem e criativos para redes</li>
+              <li data-i18n="services.s3.l3">Tráfego pago (Meta e Google)</li>
+              <li data-i18n="services.s3.l4">Marketing para o mercado imobiliário</li>
+            </ul>
+            <a class="link-arrow" data-wa="s3" href="https://wa.me/5585987191436" target="_blank" rel="noopener"><span data-i18n="services.ask">Pedir orçamento</span> <span>→</span></a>
+          </article>
+        </div>
+
+        <div class="services-cta reveal">
+          <p><span data-i18n="services.cta.small">Não sabe por onde começar?</span><b data-i18n="services.cta.big">Conte sua ideia em 2 minutos. Eu respondo pessoalmente.</b></p>
+          <a class="btn btn-sun" data-wa="idea" href="https://wa.me/5585987191436" target="_blank" rel="noopener"><svg><use href="#i-wa" /></svg><span data-i18n="services.cta.btn">Conversar agora</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IMÓVEIS ============ -->
+    <section class="section" id="imoveis">
+      <div class="container">
+        <div class="estate-card reveal">
+          <div class="estate-left">
+            <img class="estate-logo" src="assets/logos/beach-real-estate.png" alt="Beach Real Estate" loading="lazy" />
+            <span class="eyebrow" data-i18n="estate.eyebrow">Mercado imobiliário</span>
+            <h2 class="h2" data-i18n="estate.title">Imóveis e investimentos no litoral do Ceará.</h2>
+            <p data-i18n="estate.text">Na Beach Real Estate, eu e meu sócio Markus Fischer ajudamos brasileiros e estrangeiros a comprar, vender e investir com segurança, do primeiro contato até o contrato.</p>
+            <ul class="estate-points">
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
+                <div><b data-i18n="estate.p1.t">Atendimento internacional</b><span data-i18n="estate.p1.d">Clientes de vários países, atendidos no idioma deles.</span>
+                  <div class="langs"><span>PT</span><span>EN</span><span>DE</span><span>FR</span><span>ES</span></div></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg></span>
+                <div><b data-i18n="estate.p2.t">Do lançamento à revenda</b><span data-i18n="estate.p2.d">Parcerias com incorporadoras, contratos e acompanhamento completo.</span></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M6 16l4-5 3 3 5-7"/></svg></span>
+                <div><b data-i18n="estate.p3.t">Em breve: fundos de investimento</b><span data-i18n="estate.p3.d">Atuação como advisor para fundos que querem investir no Brasil.</span></div>
+              </li>
+            </ul>
+            <a class="btn btn-gold" href="https://beach-re.com" target="_blank" rel="noopener"><span data-i18n="estate.btn">Conhecer a Beach Real Estate</span><svg><use href="#i-arrow" /></svg></a>
+          </div>
+          <div class="estate-right" aria-hidden="true">
+            <div class="sun"></div>
+            <svg class="kite" viewBox="0 0 100 120"><path d="M8 40 Q50 -6 92 40 Q50 26 8 40z" fill="#ff7a45"/><path d="M8 40 Q50 26 92 40" fill="none" stroke="#ffd27a" stroke-width="2"/><path d="M14 40 L50 118 M86 40 L50 118" stroke="rgba(255,255,255,.45)" stroke-width="1"/></svg>
+            <svg class="waves" viewBox="0 0 600 300" preserveAspectRatio="none">
+              <path d="M0 120 Q75 90 150 120 T300 120 T450 120 T600 120 V300 H0z" fill="#0d4d6b" opacity=".55"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M0 120 Q75 90 150 120 T300 120 T450 120 T600 120 V300 H0z;M0 120 Q75 150 150 120 T300 120 T450 120 T600 120 V300 H0z;M0 120 Q75 90 150 120 T300 120 T450 120 T600 120 V300 H0z"/></path>
+              <path d="M0 170 Q75 140 150 170 T300 170 T450 170 T600 170 V300 H0z" fill="#0a7b86" opacity=".6"><animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 170 Q75 140 150 170 T300 170 T450 170 T600 170 V300 H0z;M0 170 Q75 200 150 170 T300 170 T450 170 T600 170 V300 H0z;M0 170 Q75 140 150 170 T300 170 T450 170 T600 170 V300 H0z"/></path>
+              <path d="M0 220 Q75 195 150 220 T300 220 T450 220 T600 220 V300 H0z" fill="#e9dcc4" opacity=".9"/>
+            </svg>
+            <span class="place">3.7° S · 38.5° W — CEARÁ, BRASIL</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="section" id="projetos">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="projects.eyebrow">Projetos</span>
+          <h2 class="h2 reveal" data-i18n="projects.title">Coisas que já saíram do papel.</h2>
+          <p class="lead reveal" data-i18n="projects.lead">Alguns projetos que construí para empresas reais, incluindo as minhas.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project reveal">
+            <div class="project-top"><span class="project-type" data-i18n="projects.p1.type">Sistema + IA</span><span class="project-status" data-i18n="projects.inuse">Em uso</span></div>
+            <h3>BRE Hub</h3>
+            <p data-i18n="projects.p1.text">Sistema interno da Beach Real Estate para organizar imóveis, documentos e gerar contratos com inteligência artificial.</p>
+            <p class="result" data-i18n="projects.p1.result">Usado no dia a dia pela equipe da imobiliária.</p>
+            <div class="project-links"><a href="https://bre-hub-amber.vercel.app" target="_blank" rel="noopener" data-i18n="projects.online">Ver online ↗</a></div>
+          </article>
+          <article class="project reveal d1">
+            <div class="project-top"><span class="project-type sun" data-i18n="projects.p2.type">Inteligência Artificial</span><span class="project-status" data-i18n="projects.open">Código aberto</span></div>
+            <h3 data-i18n="projects.p2.title">Gerador de Contratos com IA</h3>
+            <p data-i18n="projects.p2.text">Você descreve o negócio em texto comum e a IA preenche o contrato, revisa e aponta riscos.</p>
+            <p class="result" data-i18n="projects.p2.result">Locação, prestação de serviços e compra e venda, prontos para imprimir.</p>
+            <div class="project-links"><a href="https://github.com/Willianpimenta/gerador-contratos" target="_blank" rel="noopener" data-i18n="projects.code">Ver código ↗</a></div>
+          </article>
+          <article class="project reveal">
+            <div class="project-top"><span class="project-type sky" data-i18n="projects.p3.type">Site</span><span class="project-status" data-i18n="projects.client">Cliente</span></div>
+            <h3>João Buggy Tour</h3>
+            <p data-i18n="projects.p3.text">Site para uma empresa de passeios de buggy no litoral cearense, pensado para turistas que chegam pelo celular.</p>
+            <p class="result" data-i18n="projects.p3.result">Mais presença online para fechar passeios direto com o cliente.</p>
+            <div class="project-links"><span class="muted" data-i18n="projects.clientwork">Projeto de cliente</span></div>
+          </article>
+          <article class="project reveal d1">
+            <div class="project-top"><span class="project-type" data-i18n="projects.p4.type">Sistema de gestão</span><span class="project-status" data-i18n="projects.inuse">Em uso</span></div>
+            <h3>Tiks</h3>
+            <p data-i18n="projects.p4.text">Sistema para gestão de transporte de alunos e vendas: cadastro, controle e operação em um só lugar.</p>
+            <p class="result" data-i18n="projects.p4.result">Menos planilha, mais controle da operação.</p>
+            <div class="project-links"><a href="https://tiks-sistema.vercel.app" target="_blank" rel="noopener" data-i18n="projects.online">Ver online ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BANNER DEV ============ -->
+    <section class="section" style="padding-top:20px">
+      <div class="container">
+        <div class="dev-banner reveal">
+          <div>
+            <span class="eyebrow" data-i18n="devb.eyebrow">Para recrutadores e devs</span>
+            <h2 class="h2" data-i18n="devb.title">Quer ver o lado técnico?</h2>
+            <p data-i18n="devb.text">Na página Carreira Dev estão minha stack, os repositórios com testes e CI, como trabalho com IA no desenvolvimento e o que estou estudando agora.</p>
+            <a class="btn btn-primary" href="dev/"><svg><use href="#i-code" /></svg><span data-i18n="devb.btn">Abrir Carreira Dev</span></a>
+          </div>
+          <div class="code-card" aria-hidden="true">
+            <div class="code-bar"><i></i><i></i><i></i></div>
+<pre><span class="k">const</span> willian = {
+  <span class="p">role</span>: <span class="s">"Full Stack Developer"</span>,
+  <span class="p">stack</span>: [<span class="s">"TypeScript"</span>, <span class="s">"Node"</span>, <span class="s">"React"</span>, <span class="s">"Python"</span>],
+  <span class="p">ai</span>: [<span class="s">"LLMs"</span>, <span class="s">"RAG"</span>, <span class="s">"Agents"</span>],
+  <span class="p">tests</span>: <span class="n">true</span>,
+  <span class="p">based</span>: <span class="s">"Fortaleza, BR"</span>,
+};
+<span class="c">// open to work & projects</span> <span class="cursor"></span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA FINAL ============ -->
+    <section class="final" id="contato">
+      <div class="container">
+        <div class="logo3d-stage reveal" aria-hidden="true">
+          <div class="orbit"><i></i></div>
+          <div class="logo3d" id="logo3d"></div>
+        </div>
+        <p class="magic" data-i18n="final.magic">Vamos criar algo incrível</p>
+        <h2 class="h2 reveal" data-i18n="final.title">Tem uma ideia? <span class="grad-sea">Vamos tirar do papel.</span></h2>
+        <p class="lead reveal" data-i18n="final.lead">Sistema, site, aplicativo, automação com IA ou um imóvel no litoral do Ceará: me chama e a gente conversa.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" data-wa="hello" href="https://wa.me/5585987191436" target="_blank" rel="noopener"><svg><use href="#i-wa" /></svg><span data-i18n="cta.whatsapp">Falar no WhatsApp</span></a>
+          <a class="btn" href="mailto:wr.198400@gmail.com"><svg><use href="#i-mail" /></svg><span>wr.198400@gmail.com</span></a>
+        </div>
+        <div class="socials">
+          <a href="https://www.instagram.com/willianrodriguespi/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig" /></svg></a>
+          <a href="https://www.linkedin.com/in/willian-rodrigues-dev/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in" /></svg></a>
+          <a href="https://github.com/Willianpimenta" target="_blank" rel="noopener" aria-label="GitHub"><svg><use href="#i-gh" /></svg></a>
+          <a href="https://www.instagram.com/astrum.tech/" target="_blank" rel="noopener" aria-label="Instagram Astrum"><img src="assets/logos/astrum-tech.png" alt="" style="width:20px;height:20px;filter:brightness(0) invert(1)" /></a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer mono">
-    <p>© <span id="ano"></span> Willian Pimenta · feito à mão com HTML, CSS & JS</p>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#topo" class="brand"><svg><use href="#wp-mark" stroke="url(#wpGrad)" /></svg><span>Willian Pimenta</span></a>
+      <span>© <span class="year">2026</span> · <span data-i18n="footer.made">Feito à mão em Fortaleza, Ceará</span></span>
+      <a href="dev/" class="mono" data-i18n="nav.dev">&lt;/&gt; Carreira Dev</a>
+    </div>
   </footer>
 
-  <script src="script.js"></script>
+  <a class="wa-float" id="waFloat" data-wa="hello" href="https://wa.me/5585987191436" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa" /></svg></a>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
